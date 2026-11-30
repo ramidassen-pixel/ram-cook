@@ -211,3 +211,24 @@ blockquote { margin: 20px 0; padding: 12px 18px; border-left: 4px solid var(--st
 .hero .btn.ghost:hover { background: rgba(255,255,255,.12); }
 .hero .btn:not(.ghost) { background: #fff; color: var(--brand) !important; }
 .hero .btn:not(.ghost):hover { background: #f6e6da; }
+
+/* ---------- Photos ---------- */
+.hero.has-photo {
+  background:
+    linear-gradient(160deg, rgba(74,26,8,.86) 0%, rgba(122,46,18,.72) 100%),
+    url("/assets/img/photos/hero-steaming-pot-800.jpg") center / cover no-repeat;
+  padding: 72px 0 80px;
+}
+@media (min-width: 800px) {
+  .hero.has-photo {
+    background:
+      linear-gradient(160deg, rgba(74,26,8,.86) 0%, rgba(122,46,18,.72) 100%),
+      url("/assets/img/photos/hero-steaming-pot-1600.jpg") center / cover no-repeat;
+  }
+}
+.photo { margin: 20px 0 24px; }
+.photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); background: var(--bg-soft); }
+.photo figcaption { font-size: .85rem; color: var(--muted, #6b5a50); margin-top: 6px; }
+.card.has-thumb { padding: 0; overflow: hidden; }
+.card.has-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--bg-soft); }
+.card.has-thumb .card-body { padding: 16px 18px; }
