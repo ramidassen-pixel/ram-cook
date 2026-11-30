@@ -215,14 +215,14 @@ blockquote { margin: 20px 0; padding: 12px 18px; border-left: 4px solid var(--st
 /* ---------- Photos ---------- */
 .hero.has-photo {
   background:
-    linear-gradient(160deg, rgba(74,26,8,.86) 0%, rgba(122,46,18,.72) 100%),
+    linear-gradient(160deg, rgba(60,20,6,.74) 0%, rgba(122,46,18,.45) 100%),
     url("/assets/img/photos/hero-steaming-pot-800.jpg") center / cover no-repeat;
   padding: 72px 0 80px;
 }
 @media (min-width: 800px) {
   .hero.has-photo {
     background:
-      linear-gradient(160deg, rgba(74,26,8,.86) 0%, rgba(122,46,18,.72) 100%),
+      linear-gradient(160deg, rgba(60,20,6,.74) 0%, rgba(122,46,18,.45) 100%),
       url("/assets/img/photos/hero-steaming-pot-1600.jpg") center / cover no-repeat;
   }
 }
