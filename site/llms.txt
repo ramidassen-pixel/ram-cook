@@ -1,0 +1,23 @@
+# Ram Cook
+
+> A cooking and kitchen tool review blog for home cooks, written by someone who has loved cooking for ten years. Reviews keep verified product facts (with sources) separate from clearly labelled personal opinion, and say plainly whether the product has been used. Started in November 2026.
+
+## How the reviews work
+- Every product fact links to the maker's or a retailer's page, with the date it was checked.
+- Each review states whether Ram Cook has used the product. The current reviews are research-based: the products have not been used yet.
+- No prices, ratings or test results are made up. Readers are told to check the seller's page for the current price.
+- Affiliate links, when there are any, are marked and disclosed next to the link. There are none yet.
+
+## Reviews
+- [Victorinox Fibrox 8 in chef's knife review](https://ram-cook.pages.dev/reviews/victorinox-fibrox-chefs-knife-review): specs from Victorinox, pros and cons, what to check before buying.
+- [Lodge 10.25 in cast iron skillet (L8SK3) review](https://ram-cook.pages.dev/reviews/lodge-cast-iron-skillet-review): specs from a retailer listing, care, pros and cons.
+- [ThermoPro TP19H instant-read thermometer review](https://ram-cook.pages.dev/reviews/thermopro-tp19h-thermometer-review): the maker's specs and claims, clearly labelled as claims.
+
+## Guides
+- [How to care for a cast iron pan](https://ram-cook.pages.dev/guides/cast-iron-care): washing, drying, oiling, fixing rust, reseasoning, and what to do without an oven. Based on Lodge's care instructions.
+- [How to keep your kitchen knife sharp](https://ram-cook.pages.dev/guides/knife-sharpening): dull-knife tests, honing versus sharpening, using a honing steel. Based on Victorinox's guide.
+
+## About and contact
+- [About](https://ram-cook.pages.dev/about)
+- [Affiliate disclosure](https://ram-cook.pages.dev/disclosure)
+- Email: ramcook365@gmail.com
