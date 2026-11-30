@@ -167,7 +167,7 @@ def seo_files(settings):
         if not path.endswith(".html"):
             continue
         rel = os.path.relpath(path, SITE).replace(os.sep, "/")
-        if rel.startswith("go/") or rel == "404.html":
+        if rel.startswith("go/") or rel == "404.html" or re.match(r"google[0-9a-f]+\.html$", rel):
             continue
         with open(path, encoding="utf-8") as f:
             text = f.read()
