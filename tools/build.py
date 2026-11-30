@@ -173,8 +173,8 @@ def seo_files(settings):
             text = f.read()
         if re.search(r'<meta name="robots" content="noindex', text):
             continue
-        loc = base + "/" + (rel[:-10] if rel.endswith("index.html") else rel)
-        prio = "1.0" if rel == "index.html" else ("0.9" if rel.startswith(("compare/", "reviews/")) else "0.7")
+        loc = base + "/" + (rel[:-10] if rel.endswith("index.html") else rel[:-5])  # Cloudflare Pages serves /page, redirecting /page.html
+        prio = "1.0" if rel == "index.html" else ("0.9" if rel.startswith(("compare/", "reviews/", "guides/")) else "0.7")
         if rel in ("privacy.html", "terms.html", "disclosure.html", "contact.html"):
             prio = "0.3"
         urls.append("  <url><loc>%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>" % (html.escape(loc), today, prio))
