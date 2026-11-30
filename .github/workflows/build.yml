@@ -1,0 +1,61 @@
+# Runs automatically (free) every time you change settings.json, tools/links.csv
+# or anything in site/ on GitHub, including from the GitHub mobile app.
+# It personalizes pages, creates your /go/ short links and rebuilds the sitemap,
+# then saves the result back to the repo. Cloudflare Pages / Netlify then publish it.
+name: Build site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "settings.json"
+      - "tools/links.csv"
+      - "tools/build.py"
+      - "site/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Personalize, short links, sitemap
+        run: python3 tools/build.py
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site tools/.applied.json
+          git diff --cached --quiet || git commit -m "Build site (automatic)"
+          git push
+      # Optional: publish on GitHub Pages too. Only works on a PUBLIC repo (or a paid plan).
+      # Turn on by adding a repository variable DEPLOY_GITHUB_PAGES = true
+      # (Settings > Secrets and variables > Actions > Variables) and setting
+      # Settings > Pages > Source = "GitHub Actions".
+      - if: vars.DEPLOY_GITHUB_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy-pages:
+    if: vars.DEPLOY_GITHUB_PAGES == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
