@@ -133,6 +133,19 @@
     }, { passive: true });
   }
 
+  /* ---------- 6b. Click-to-play YouTube (nothing loads from YouTube until clicked) ---------- */
+  document.querySelectorAll(".yt-facade[data-yt]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(btn.dataset.yt) + "?autoplay=1&rel=0";
+      f.title = btn.dataset.title || "YouTube video";
+      f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
+      f.allowFullscreen = true;
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      btn.replaceWith(f);
+    });
+  });
+
   /* ---------- 7. Mobile menu + footer year ---------- */
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".nav");
