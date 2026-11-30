@@ -232,3 +232,13 @@ blockquote { margin: 20px 0; padding: 12px 18px; border-left: 4px solid var(--st
 .card.has-thumb { padding: 0; overflow: hidden; }
 .card.has-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--bg-soft); }
 .card.has-thumb .card-body { padding: 16px 18px; }
+
+/* ---------- Click-to-play video ---------- */
+.video { margin: 20px 0 24px; }
+.video iframe, .yt-facade { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); }
+.yt-facade { position: relative; padding: 0; cursor: pointer; background: #1d1310; overflow: hidden; }
+.yt-facade img { width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+.yt-facade .play { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: #fff; font-weight: 700; font-size: 1rem; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+.yt-facade .play::before { content: ""; width: 68px; height: 48px; border-radius: 12px; background: #c4302b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center / 28px no-repeat; }
+.yt-facade:focus-visible { outline: 3px solid var(--cta); outline-offset: 3px; }
+.video figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
