@@ -16,6 +16,7 @@
 ## Guides
 - [How to care for a cast iron pan](https://ram-cook.pages.dev/guides/cast-iron-care): washing, drying, oiling, fixing rust, reseasoning, and what to do without an oven. Based on Lodge's care instructions.
 - [How to keep your kitchen knife sharp](https://ram-cook.pages.dev/guides/knife-sharpening): dull-knife tests, honing versus sharpening, using a honing steel. Based on Victorinox's guide.
+- [How to use a meat thermometer](https://ram-cook.pages.dev/guides/meat-thermometer): safe internal cooking temperatures, where to place the probe, and how to check accuracy. Based on FoodSafety.gov and USDA FSIS guidance.
 
 ## About and contact
 - [About](https://ram-cook.pages.dev/about)
